@@ -37,8 +37,7 @@ body {
   margin: auto;
   color: #18487b;
   border-radius: 10px;
-  padding-top: 15px;
-  padding-bottom: 25px;
+  padding: 15px 10px;
 }
 .light-blue {
   color: #b9dcff;
