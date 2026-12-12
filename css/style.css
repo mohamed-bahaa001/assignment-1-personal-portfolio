@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  font-family: roboto;
+}
+body {
+  margin: 0;
+}
+.bsection {
+  background-color: #e3ecf7;
+  overflow: auto;
+}
+@font-face {
+  font-family: roboto;
+  src: url(../fonts/Roboto-VariableFont_wdth\,wght.ttf);
+}
+.section1 {
+  /* background-color: #ff1100; */
+  margin-top: 30px;
+}
+.section2 {
+  /* background-color: #c300ff; */
+  margin-top: 30px;
+}
+.cont {
+  width: 700px;
+  background-color: #18487b;
+  text-align: center;
+  margin: auto;
+  color: white;
+  border-radius: 10px;
+  padding-top: 15px;
+  padding-bottom: 25px;
+}
+.cont2 {
+  width: 700px;
+  background-color: #ffffff;
+  margin: auto;
+  color: #18487b;
+  border-radius: 10px;
+  padding-top: 15px;
+  padding-bottom: 25px;
+}
+.light-blue {
+  color: #b9dcff;
+  margin-bottom: 20px;
+}
+.cont button {
+  border: solid rgb(226, 226, 226) 1px;
+  border-radius: 30px;
+  color: white;
+  background-color: transparent;
+  padding: 10px 20px;
+}
+hr {
+  border: #18487b2c solid 1px;
+}
+
+.cont2 img {
+  width: 130px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+.right {
+  /* background-color: coral; */
+  float: right;
+  width: 70%;
+  margin-top: 10px;
+}
+.clear-fix {
+  clear: both;
+}
+.cont2 button {
+  border: solid #18487b 1px;
+  border-radius: 30px;
+  color: #ffffff;
+  background-color: #18487b;
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+
+.cont2 a {
+  display: block;
+}
+.html5,
+.css3,
+.js,
+.react {
+  float: left;
+  width: 25%;
+  border: #18487b62 solid 1px;
+  border-radius: 10px;
+}
+.cont2 h4 {
+  color: #00ccff;
+}
+.child1 {
+  width: 80%;
+  /* background-color: darkgoldenrod; */
+  border-left: #18487b solid 3px;
+  border-radius: 5px;
+}
+
+.child3 {
+  width: 80%;
+  /* background-color: rgb(0, 255, 55); */
+  border-left: #18487b solid 3px;
+  border-radius: 5px;
+}
+.child1 img {
+  width: 10%;
+}
+
+.child2 {
+  float: right;
+  width: 80%;
+}
+.child2 h6 {
+  color: #00ccff;
+}
+.child2 p {
+  font-size: 10px;
+}
+.child3 img {
+  width: 10%;
+}
+#contact a {
+  display: inline;
+}
